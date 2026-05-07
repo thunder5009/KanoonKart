@@ -1,0 +1,10 @@
+node_modules
+backend/__pycache__
+backend/.venv
+backend/data
+backend/.pytest_cache
+dist
+.git
+.gitignore
+.vscode
+.DS_Store
